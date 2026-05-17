@@ -14,7 +14,7 @@ Get your hands dirty by installing Terraform on both MacOS, Linux and Windows. W
 
 Dive into AWS integration with Terraform. You'll learn how to set up your AWS credentials and configure the AWS provider within Terraform to start provisioning resources.
 
-#### Writing Your First Terraform Code
+#### WRiting Your First Terraform Code
 
 Start writing actual Terraform code with a simple example. Learn about the basic structure of a Terraform configuration file and how to define resources using the HCL language.
 
